@@ -117,6 +117,22 @@ _GLIBCXX_BEGIN_NAMESPACE_VERSION
   __throw_overflow_error(const char*)
   { std::__terminate(); }
 
+  __attribute__((__noreturn__)) inline void
+  __throw_logic_error(const char*)
+  { std::__terminate(); }
+
+  __attribute__((__noreturn__)) inline void
+  __throw_domain_error(const char*)
+  { std::__terminate(); }
+
+  __attribute__((__noreturn__)) inline void
+  __throw_length_error(const char*)
+  { std::__terminate(); }
+
+  __attribute__((__noreturn__)) inline void
+  __throw_underflow_error(const char*)
+  { std::__terminate(); }
+
 #endif // HOSTED
 
 _GLIBCXX_END_NAMESPACE_VERSION

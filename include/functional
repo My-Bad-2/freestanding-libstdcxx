@@ -88,8 +88,8 @@
 # include <bits/ranges_cmp.h> // std::identity, ranges::equal_to etc.
 # include <compare>
 #endif
-#if __glibcxx_move_only_function || __glibcxx_copyable_function || \
-    __glibcxx_function_ref
+#if (__glibcxx_move_only_function || __glibcxx_copyable_function || \
+    __glibcxx_function_ref) && __has_include(<bits/funcwrap.h>)
 # include <bits/funcwrap.h>
 #endif
 

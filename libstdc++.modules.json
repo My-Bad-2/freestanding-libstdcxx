@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "revision": 1,
+  "modules": [
+    {
+      "logical-name": "std",
+      "source-path": "src/std.cc",
+      "is-std-library": true,
+      "local-arguments": {
+        "system-include-directories": [
+          "include"
+        ]
+      }
+    },
+    {
+      "logical-name": "std.compat",
+      "source-path": "src/std.compat.cc",
+      "is-std-library": true,
+      "local-arguments": {
+        "system-include-directories": [
+          "include"
+        ]
+      }
+    }
+  ]
+}

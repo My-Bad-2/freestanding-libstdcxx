@@ -30,10 +30,14 @@
 
 // C
 // Don't include cassert, it's not suitable for PCH or header unit.
+#if __has_include(<cctype>)
 #include <cctype>
+#endif
 #include <cfloat>
 #include <climits>
+#if __has_include(<csetjmp>)
 #include <csetjmp>
+#endif
 #include <cstdarg>
 #include <cstddef>
 #include <cstdlib>
@@ -74,7 +78,9 @@
 #endif
 
 #if __cplusplus >= 201703L
+#if __has_include(<any>)
 #include <any>
+#endif
 // #include <execution>
 #include <optional>
 #include <variant>
@@ -97,7 +103,9 @@
 
 #if __cplusplus > 202002L
 #include <expected>
+#if __has_include(<stdatomic.h>)
 #include <stdatomic.h>
+#endif
 #endif
 
 #if _GLIBCXX_HOSTED
