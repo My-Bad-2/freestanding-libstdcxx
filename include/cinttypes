@@ -1,0 +1,16 @@
+#pragma once
+
+#ifdef _GLIBCXX_SYSHDR
+#pragma GCC system_header
+#endif
+
+#if __has_include(<inttypes.h>)
+#include <cstdint>
+#include <inttypes.h>
+
+namespace std {
+using ::imaxabs;
+using ::imaxdiv;
+using ::imaxdiv_t;
+}  // namespace std
+#endif
