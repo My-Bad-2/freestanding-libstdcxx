@@ -141,6 +141,11 @@ namespace std
 #endif
 
 #endif // _GLIBCXX_USE_C99_STDINT
+
+#ifdef __SIZEOF_INT128__
+  using int128_t = __int128_t;
+  using uint128_t = __uint128_t;
+#endif
 } // namespace std
 
 #endif // C++11

@@ -59,6 +59,10 @@ export
   using std::uint16_t;
   using std::uint32_t;
   using std::uint64_t;
+#ifdef __SIZEOF_INT128__
+  using std::int128_t;
+  using std::uint128_t;
+#endif
   using std::uint_fast16_t;
   using std::uint_fast32_t;
   using std::uint_fast64_t;
